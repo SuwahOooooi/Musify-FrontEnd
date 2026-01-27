@@ -1,0 +1,241 @@
+.playlist-detail-container {
+  padding: 30px;
+  color: var(--text-color);
+}
+
+.back-btn {
+  margin-bottom: 20px;
+  padding: 8px 16px;
+  background: transparent;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--text-color);
+}
+
+.playlist-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.playlist-header h1 {
+  font-size: 32px;   
+  font-weight: 700;
+  margin: 0 0 10px 0;
+}
+
+.playlist-title {
+  margin: 0 0 10px 0;
+}
+
+.playlist-count {
+  color: #888;
+  background: var(--card-bg);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  border: 1px solid var(--border-color);
+}
+
+.delete-playlist-btn {
+  padding: 8px 14px;
+  background: transparent;
+  border: 1px solid #dc2626;
+  color: #dc2626;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.songs-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.song-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  align-items: center;
+}
+
+.song-title-text {
+  display: block;
+}
+
+.song-artist-text {
+  color: #888;
+  font-size: 14px;
+}
+
+.song-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.play-btn {
+  padding: 5px 10px;
+  background: #eee;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-song-btn {
+  padding: 5px 10px;
+  background: #ff4444;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 60px;
+  background: var(--card-bg);
+  border-radius: 12px;
+}
+
+.empty-state p {
+  margin-bottom: 16px;
+}
+
+.empty-state .search-btn {
+  margin-top: 4px;
+}
+
+.search-btn {
+  padding: 12px 24px;
+  background: #646cff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.loading {
+  padding: 20px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.modal-actions button {
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.modal-actions button:not(.danger) {
+  background: transparent;
+  color: #d1d5db;
+  border: 1px solid #4b5563;
+}
+
+.modal-actions button:not(.danger):hover {
+  background: #374151;
+}
+
+.modal-actions .danger {
+  background: #ef4444;
+  color: white;
+}
+
+.modal-actions .danger:hover {
+  background: #dc2626;
+}
+
+.modal-actions button:active {
+  transform: scale(0.96);
+}
+
+.rename-playlist-btn {
+  padding: 8px 14px;
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+  margin-right: 10px;
+}
+
+.rename-playlist-btn:hover {
+  background: var(--card-bg);
+  border-color: #646cff;
+}
+
+.rename-playlist-input {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px 14px;
+  background: #111827;       
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.rename-playlist-input::placeholder {
+  color: #6b7280;
+}
+
+.rename-playlist-input:focus {
+  border-color: #646cff;
+  box-shadow: 0 0 0 2px rgba(100,108,255,0.25);
+}
+
+@media (max-width: 500px) {
+  .playlist-detail-container {
+    max-width: 360px;
+    margin: 0 auto;
+    padding: 12px;
+  }
+
+  .playlist-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .playlist-header button {
+    width: 100%;
+  }
+
+  .playlist-songs {
+    gap: 12px;
+  }
+
+  .playlist-song {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .playlist-song-actions {
+    width: 100%;
+    display: flex;
+    gap: 8px;
+  }
+
+  .playlist-song-actions button {
+    flex: 1;
+  }
+}

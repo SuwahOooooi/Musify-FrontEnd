@@ -1,0 +1,136 @@
+.dashboard-container {
+  padding: 20px;
+}
+
+.dashboard-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.playlists-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.playlist-card {
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.playlist-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.playlist-img {
+  width: 100%;
+  border-radius: 4px;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  background-color: #ddd;
+}
+
+.playlist-title {
+  font-size: 16px;
+  margin: 10px 0 5px;
+  font-weight: 600;
+}
+
+.playlist-count {
+  color: gray;
+  font-size: 12px;
+}
+
+@media (max-width: 500px) {
+  .dashboard-container {
+    max-width: 360px;   
+    margin: 0 auto;   
+    padding: 12px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+
+  .create-section {
+    padding: 14px;
+  }
+
+  .playlists-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}
+
+@media (max-width: 500px) {
+  .dashboard-container {
+    max-width: 360px;
+    margin: 0 auto;
+    padding: 12px;
+  }
+
+  .create-section {
+    width: 100%;
+    padding: 14px;
+  }
+
+  .create-section form {
+    flex-direction: column;
+    max-width: 100%;
+  }
+
+  .create-section input,
+  .create-section button {
+    width: 100%;
+  }
+
+  .playlists-section {
+    width: 100%;
+  }
+
+  .playlists-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .playlist-card {
+    width: 100%;
+  }
+
+  .dashboard-header h1 {
+    font-size: 1.4rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .main-content,
+  .page-content,
+  .dashboard-container {
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 16px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .dashboard-container {
+    padding: 24px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}

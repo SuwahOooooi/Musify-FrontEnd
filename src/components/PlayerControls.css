@@ -1,0 +1,65 @@
+.player-controls {
+  position: fixed;
+  bottom: 0;
+  left: 250px;
+  right: 0;
+  height: 90px;
+  background-color: var(--sidebar-bg);
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  box-shadow: 0 -5px 15px rgba(0,0,0,0.05);
+  z-index: 1000;
+  transition: background-color 0.3s;
+}
+
+.player-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 200px;
+}
+
+.player-thumb {
+  width: 55px;
+  height: 55px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.player-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.player-title {
+  color: var(--text-color);
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.player-artist {
+  color: #888;
+  font-size: 12px;
+}
+
+.play-btn {
+  background: #646cff;
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  transition: transform 0.1s;
+}
+
+.play-btn:active {
+  transform: scale(0.95);
+}
