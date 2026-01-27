@@ -1,0 +1,37 @@
+.navbar {
+  height: 60px;
+  background-color: var(--sidebar-bg);
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 20px;
+}
+
+.navbar-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.navbar-username {
+  color: var(--text-color);
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.navbar-avatar {
+  width: 35px;
+  height: 35px;
+  background: #646cff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+}

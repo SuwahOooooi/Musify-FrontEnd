@@ -1,0 +1,94 @@
+.search-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+.search-container h1 {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.search-controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.search-controls form {
+  display: flex;
+  flex: 1;
+  gap: 12px;
+}
+
+.search-controls input,
+.search-controls select {
+  height: 44px;
+  padding: 0 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  color: var(--text-color);
+  flex: 1;
+}
+
+.search-controls button {
+  height: 44px;
+  padding: 0 20px;
+  border-radius: 8px;
+  background: #646cff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.results-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.results-grid > div {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+@media (max-width: 500px) {
+  .search-container {
+    max-width: 100%;
+    padding: 16px;
+  }
+
+  .search-container h1 {
+    text-align: center;
+    font-size: 1.4rem;
+  }
+
+  .search-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .search-controls form {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .search-controls input,
+  .search-controls select,
+  .search-controls button {
+    width: 100%;
+  }
+
+  .results-grid {
+    align-items: center;
+  }
+
+  .results-grid > div {
+    width: 100%;
+  }
+}
